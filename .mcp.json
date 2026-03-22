@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "nlkart-db": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["c:/Practice/AI/ClaudeCode/ClaudeDemo/nlkart-mcp-servers/db_server.py"]
+    },
+    "nlkart-business": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["c:/Practice/AI/ClaudeCode/ClaudeDemo/nlkart-mcp-servers/business_server.py"]
+    }
+  }
+}
