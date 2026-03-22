@@ -7,13 +7,6 @@ Standalone Python scripts for business operations: rating calculation, offer mat
 - Python 3.11, pyodbc (SQL Server direct queries — NOT SQLAlchemy)
 - Standalone scripts (no Flask, no web framework)
 
-## Scripts
-- `rating_algorithm.py` — Bayesian weighted rating: WR = (v/(v+m))*R + (m/(v+m))*C
-- `offer_algorithm.py` — Matches products against OfferRules by category, season, price range, date
-- `notification_service.py` — Scans for product approved/rejected events and low stock (<10), creates DB notifications
-- `run_all.py` — Runs all three scripts sequentially
-- `config.py` — Shared DB connection config
-
 ## Conventions
 - Each script has a `main()` function returning a JSON-serializable dict
 - Scripts connect to DB via `config.py` (same connection string as nlkart-api)
